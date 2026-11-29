@@ -1,16 +1,16 @@
 # ambient-bridge
-**A privacy-preserving ("Local-First"), zero-config bridge between local AI documentation pipelines (such as [`local-ambient-scribe`](https://github.com/tobikuehl/local-ambient-scribe)) and closed, browser-based Electronic Health Records (EHRs) without open write APIs (e.g., Lemniscus).**
+**Zero-config, local-first PWA bridge transferring verified AI drafts into closed web EHRs without open write APIs.**
 
 ---
 
 ## 1. Problem Statement & Civic Tech Value
-Small practices, therapists, and social care providers face a structural interoperability bottleneck:
+Small practices face a major workflow barrier: closed Web EHRs without open write APIs.
 
 + **Privacy vs. Automation:** Sensitive patient and client records must not be sent to external cloud AI services under GDPR and medical confidentiality laws (§ 203 StGB). While local open-source AI pipelines solve data sovereignty, practitioners still hit a workflow wall when transferring notes into their practice software.
 + **Closed Web EHRs (Vendor Lock-in):** Many widely used web-based practice management systems (such as *Lemniscus*) do not provide an open REST API for writing clinical progress notes.
 + **Cross-Platform Friction:** Workarounds like browser extensions or cloud clipboards are insecure, fragile, or fail across mixed practice hardware (Linux/Windows/macOS at the front desk, iPads/Android tablets in treatment rooms).
 
-**Solution:** `ambient-bridge` closes this gap with a **maintenance-free, local Progressive Web App (PWA)** featuring **mDNS auto-discovery**, **automated local TLS**, and explicit **Human-in-the-Loop** verification—without cloud dependencies, browser plugins, or manual client configuration files.
+**Solution:** `ambient-bridge` closes this gap with a **with a zero-config, lightweight Progressive Web App** featuring **mDNS auto-discovery**, **automated local TLS**, and explicit **Human-in-the-Loop** verification—without cloud dependencies, browser plugins, or manual client configuration files.
 
 ---
 
