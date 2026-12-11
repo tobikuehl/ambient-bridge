@@ -10,7 +10,7 @@ Small practices face a major workflow barrier: closed Web EHRs without open writ
 + **Closed Web EHRs (Vendor Lock-in):** Many widely used web-based practice management systems (such as *Lemniscus*) do not provide an open REST API for writing clinical progress notes.
 + **Cross-Platform Friction:** Workarounds like browser extensions or cloud clipboards are insecure, fragile, or fail across mixed practice hardware (Linux/Windows/macOS at the front desk, iPads/Android tablets in treatment rooms).
 
-**Solution:** `ambient-bridge` closes this gap with a **with a zero-config, lightweight Progressive Web App** featuring **mDNS auto-discovery**, **automated local TLS**, and explicit **Human-in-the-Loop** verification—without cloud dependencies, browser plugins, or manual client configuration files.
+**Solution:** `ambient-bridge` closes this gap with a **lightweight Progressive Web App** featuring **mDNS auto-discovery**, **automated local TLS**, and explicit **Human-in-the-Loop** verification—without cloud dependencies, browser plugins, or manual client configuration files.
 
 ---
 
@@ -56,7 +56,6 @@ Small practices face a major workflow barrier: closed Web EHRs without open writ
 ---
 
 ## 3. Quick Start (Prototype Stub)
-
 Prerequisites: Docker and Docker Compose on the local host.
 
 ```bash
